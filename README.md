@@ -5,6 +5,7 @@
 This standalone repository prepares senior engineers, technical leads, and solution architects for the **Claude Certified Architect – Professional (`CCAR-P`)** certification. Every guide, architectural scenario, diagnostic case, and practice question is written in plain, direct engineering language and uses **Python 3.12+** with stdlib `unittest` for runnable architectural tooling and tests.
 
 > 🌐 **Interactive Study Wiki & Exam Simulator (Live):** [https://dip4k.github.io/claude_cert_architect_professional_prep/](https://dip4k.github.io/claude_cert_architect_professional_prep/)  
+> **Run Locally:** `python -m http.server 8003 --directory docs` (then open `http://localhost:8003`; see [docs/README.md](./docs/README.md))  
 > **All Certification Wikis:** [CCDV-F](https://dip4k.github.io/claude_cert_developer_foundation_prep/) · [CCDV-P](https://dip4k.github.io/claude_cert_developer_professional_prep/) · [CCAR-F](https://dip4k.github.io/claude_cert_architect_foundation_prep/) · **CCAR-P** (`claude_cert_architect_professional_prep`)
 
 ---
