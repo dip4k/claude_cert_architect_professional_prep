@@ -51,7 +51,6 @@ Every integration sits on three competing axes: **Capability & Context Cost**, *
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16
@@ -222,7 +221,6 @@ sequenceDiagram
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

@@ -9,7 +9,6 @@ Together, **Domain 3 (`21%`)**, **Domain 4 (`17%`)**, and **Domain 2 (`13%`)** a
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

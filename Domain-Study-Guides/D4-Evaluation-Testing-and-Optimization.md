@@ -49,7 +49,6 @@ Every evaluation and optimization decision follows a closed engineering loop: st
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16
@@ -172,7 +171,6 @@ Isolating the root cause from the transcript prevents teams from applying the wr
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

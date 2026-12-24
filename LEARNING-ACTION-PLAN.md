@@ -24,7 +24,6 @@ Every file in this folder is aligned to all **7 Domains** and **39 Named Skills 
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

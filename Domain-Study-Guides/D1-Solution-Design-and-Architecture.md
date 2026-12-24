@@ -47,7 +47,6 @@ Every Domain 1 architecture decision flows from **binding constraints downward**
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16
@@ -102,7 +101,6 @@ Notice the core discipline in that flow: you never get cloud-boundary residency,
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16
@@ -132,7 +130,6 @@ flowchart TD
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

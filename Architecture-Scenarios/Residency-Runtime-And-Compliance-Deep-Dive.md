@@ -9,7 +9,6 @@ Most high-difficulty `CCAR-P` scenarios weave **Domain 1 (`18%`)**, **Domain 5 (
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

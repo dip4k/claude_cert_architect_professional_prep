@@ -65,7 +65,6 @@ In `CCAR-P`, most scenario questions test whether you can identify the **binding
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

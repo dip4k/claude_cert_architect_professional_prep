@@ -11,7 +11,6 @@ The diagram below illustrates how all seven domain invariants compose end to end
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

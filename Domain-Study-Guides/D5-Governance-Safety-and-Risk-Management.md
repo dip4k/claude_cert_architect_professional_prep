@@ -51,7 +51,6 @@ The diagram below shows how a single workflow routes actions by **reversibility*
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16
@@ -114,7 +113,6 @@ Why does this separation matter? Because if you gate *every* tool call—includi
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

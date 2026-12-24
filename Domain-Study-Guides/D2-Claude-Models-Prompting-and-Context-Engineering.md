@@ -47,7 +47,6 @@ Think of Claude's context window as a **strictly ordered, finite attention budge
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16
@@ -89,7 +88,6 @@ Notice the ordering invariant: **Tools -> System -> Messages**, with **static co
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16
@@ -213,7 +211,6 @@ SHARED_PREFIX_V1 = [
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

@@ -11,7 +11,6 @@ Every `CCAR-P` question tests whether you can spot the **one hard rule that cann
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16
@@ -76,7 +75,6 @@ In plain terms, Domain 4 asks: **How do you prove the system works before launch
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16

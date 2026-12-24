@@ -45,7 +45,6 @@ Your mental model for Domain 6 follows a three-stage lifecycle chain:
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16
@@ -159,7 +158,6 @@ Proposed discovery SLA:    400 ms  (exceeded by ~9.4× before jitter or prefill)
 ```mermaid
 ---
 config:
-  htmlLabels: false
   fontFamily: "Arial, sans-serif"
   flowchart:
     padding: 16
