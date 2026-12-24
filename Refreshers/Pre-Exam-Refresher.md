@@ -37,7 +37,7 @@ Almost every `CCAR-P` scenario has **one hard rule that cannot be broken** and *
 
 - **Target pace:** Spend about **`1.6` minutes per question** (`~22` questions every `35` minutes), leaving `~10` minutes at the end to check flagged items.
 - **Unscored questions:** `10` of the `70` items are unscored pretest questions mixed invisibly—treat every question equally and never leave any blank.
-- **Multi-select check:** Every item tells you how many answers to pick; double-check your count before moving on.
+- **Multi-select check:** Every item tells you how many answers to pick, so double-check your count before moving on.
 
 ### Where Your Points Come From
 
@@ -51,7 +51,7 @@ The top four domains (**D3**, **D1**, **D4**, **D5**) make up **`72%`** of your 
 | **4** | **D5: Governance, Safety & Risk** | **`16%`** | `9–10` | Match controls to whether an action can be undone, and reject prompt-only security fixes. |
 | **5** | **D2: Claude Models, Prompting & Context** | **`13%`** | `8` | Check cache order (`Tools`, `System`, `Messages`), model prefix minimums, adaptive thinking, and structured JSON. |
 | **6** | **D7: Developer Productivity & Enablement** | **`8%`** | `5` | Default to versioned plugins, managed settings, `dontAsk` in `CI`, and human `PR` review. |
-| **7** | **D6: Stakeholder Communication & Lifecycle** | **`7%`** | `4` | Reject impossible `SLA`s and require honest remaining-risk notes in `ADR`s; do not spend more than `2.5` minutes on one item. |
+| **7** | **D6: Stakeholder Communication & Lifecycle** | **`7%`** | `4` | Reject impossible `SLA`s and require honest remaining-risk notes in `ADR`s. Never spend more than `2.5` minutes on one item. |
 
 ---
 
@@ -71,7 +71,7 @@ Before sitting the exam, explain each idea out loud in plain English for 60 seco
 - **1 (`D1`):** `ZDR` only stops Anthropic from saving data after the call—it does not keep computing inside your cloud account. Moving to `Vertex AI` or `Foundry` gives cloud residency, but you lose `Claude Managed Agents` (Bedrock has public preview only) and Foundry blocks `Dynamic Filtering`, `Agent Skills`, `Programmatic Tool Calling`, `Files API`, `response inclusion`, and `cache bypass` with HTTP `400`.
 - **2 (`D2`):** Caching matches strictly from Token `0`, so any changing text at the top breaks every block after it. Also, prefixes shorter than the model's floor (`512` on `5.2`/`5.5`, `1,024` on `sonnet-4-6`/`4-8`/`5`, `2,048` on `opus-4-7`, `4,096` on `haiku-4-5`/`opus-4-5`/`opus-4-6`) are silently ignored.
 - **3 (`D3`):** When a payment succeeds on the server right before a network timeout, a retry replays it unless the tool server checks a unique **idempotency key**. Progressive Discovery loads a compact index first and fetches full tool schemas on demand, saving tokens and improving tool choice.
-- **4 (`D4` & `D5`):** Randomize A/B order, use length-neutral rubrics, and calibrate against human gold labels. Put human approval only on irreversible, high-stakes actions; let read-only lookups run freely and log reversible edits.
+- **4 (`D4` & `D5`):** Randomize A/B order, use length-neutral rubrics, and calibrate against human gold labels. Put human approval only on irreversible, high-stakes actions, while letting read-only lookups run freely and logging reversible edits.
 - **5 (`D6` & `D7`):** Replace `"100% accuracy"` with measurable golden-set targets (`>= 98%` groundedness) and document remaining risks honestly in the `ADR`. Distribute workflows via versioned plugins, enforce safety with managed settings, run `CI` with `dontAsk`, and keep human `PR` ownership.
 
 </details>
