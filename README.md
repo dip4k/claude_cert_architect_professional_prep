@@ -4,7 +4,7 @@
 
 This standalone repository prepares senior engineers, technical leads, and solution architects for the **Claude Certified Architect – Professional (`CCAR-P`)** certification. Every guide, architectural scenario, diagnostic case, and practice question is written in plain, direct engineering language and uses **Python 3.12+** with stdlib `unittest` for runnable architectural tooling and tests.
 
-- **Interactive Practice:** Use the **Exam Simulator** in the top bar to drill all `310` items timed or by domain (or run `python -m http.server 8003 --directory docs` locally; see [docs/README.md](./docs/README.md)).
+- **Interactive Practice:** [Start Exam Simulator →](#simulator) to drill all `310` items timed or by domain (or run `python -m http.server 8003 --directory docs` locally; see [docs/README.md](./docs/README.md)).
 
 ---
 
