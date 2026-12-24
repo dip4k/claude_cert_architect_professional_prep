@@ -1,5 +1,7 @@
 # 📚 `CCAR-P` Complete Exam Refresher (`v1.1 · Effective December 7, 2026`)
 
+Prepared by **Deepak Chauhan** ([github.com/dip4k](https://github.com/dip4k))
+
 Use this complete refresher for your final review pass. Every rule below reflects the active **December 7, 2026** `70`-item `CCAR-P` blueprint (`18% / 13% / 21% / 17% / 16% / 7% / 8%`), written in plain, direct English so you can recall the reasoning—not just memorize flags.
 
 ---
