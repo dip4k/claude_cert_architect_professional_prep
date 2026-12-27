@@ -76,4 +76,4 @@ Before sitting the exam, explain each idea out loud in plain English for 60 seco
 
 </details>
 
-> **Need deeper domain summaries first?** Read [CCAR-P-Complete-Exam-Refresher.md](./CCAR-P-Complete-Exam-Refresher.md) the day before your exam, then use this rapid sheet in the final 15–30 minutes before check-in.
+> **Need deeper domain summaries first?** Read [CCAR-P-One-Doc-Master-Notes.md](./CCAR-P-One-Doc-Master-Notes.md) the day before your exam, then use this rapid sheet in the final 15–30 minutes before check-in.

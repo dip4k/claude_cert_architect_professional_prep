@@ -5,7 +5,7 @@
   1. **Packaging and Distributing Claude Code Workflows**
   2. **Agent SDK and Claude Code Configuration**
   3. **Accountability for AI-Generated Code**
-- **Canonical Core Modules & Blueprint:** [Exam Blueprint](../Exam-Blueprint.md) · [M12: Coding Agents and AI Software Development Life Cycle (`SDLC`)](../../../../12-CODING-AGENTS-AND-AI-SDLC/README.md) · [M06: Agents and Orchestration](../../../../06-AGENTS-AND-ORCHESTRATION/README.md) · [M08: AI Security and Governance](../../../../08-AI-SECURITY-AND-GOVERNANCE/README.md)
+- **Related Guides & Blueprint:** [Exam Blueprint](../Exam-Blueprint.md) · [D5 Governance](./D5-Governance-Safety-and-Risk-Management.md) · [D6 Stakeholder Communication](./D6-Stakeholder-Communication-and-Lifecycle-Management.md)
 
 Domain 7 (`8%`) tests how an architect scales **Claude Code** and the **Claude Agent Software Development Kit (`SDK`)** from a single team's local experiment to a governed, organization-wide engineering capability—without exposing production secrets in Continuous Integration and Continuous Deployment (`CI/CD`) pipelines or surrendering human ownership of shipped code.
 

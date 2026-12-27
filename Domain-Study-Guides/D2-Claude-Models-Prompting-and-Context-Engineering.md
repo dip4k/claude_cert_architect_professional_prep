@@ -10,7 +10,7 @@
 5. **Cache Breakpoints and Reusable Packaging**
 6. **Reasoning Effort and Context Lifecycle**
 
-**Canonical Core Modules:** [M01 LLM Foundations](../../../../01-LLM-FOUNDATIONS/README.md) · [M02 Prompt Engineering](../../../../02-PROMPT-ENGINEERING/README.md) · [M03 Context Engineering](../../../../03-CONTEXT-ENGINEERING/README.md) · [M10 Cost, Latency, and Scale](../../../../10-COST-LATENCY-AND-SCALE/README.md) · [M13 Multimodal AI](../../../../13-MULTIMODAL-AI/README.md)
+**Related Guides:** [Exam Blueprint](../Exam-Blueprint.md) · [D1 Solution Design](./D1-Solution-Design-and-Architecture.md) · [D4 Evaluation](./D4-Evaluation-Testing-and-Optimization.md)
 
 Domain 2 tests whether you can select the right Claude model tier, repair underspecified system prompts without over-constraining legitimate variation, structure prefixes for prompt caching, and sustain accuracy across long-running agent sessions without blowing your latency or token budget.
 

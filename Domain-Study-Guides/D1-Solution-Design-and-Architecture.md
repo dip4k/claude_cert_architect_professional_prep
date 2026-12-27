@@ -10,7 +10,7 @@
 5. **Value-Based Architectural Decisions**
 6. **Deployment Surface and Agent Runtime Selection**
 
-**Canonical Core Modules:** [M01 LLM Foundations](../../../../01-LLM-FOUNDATIONS/README.md) · [M05 Tools, API, and MCP](../../../../05-TOOLS-API-AND-MCP/README.md) · [M06 Agents and Orchestration](../../../../06-AGENTS-AND-ORCHESTRATION/README.md) · [M08 AI Security and Governance](../../../../08-AI-SECURITY-AND-GOVERNANCE/README.md) · [M09 Observability and SRE](../../../../09-OBSERVABILITY-AND-SRE/README.md) · [M10 Cost, Latency, and Scale](../../../../10-COST-LATENCY-AND-SCALE/README.md) · [M11 Advanced Agents and Durability](../../../../11-ADVANCED-AGENTS-AND-DURABILITY/README.md)
+**Related Guides:** [Exam Blueprint](../Exam-Blueprint.md) · [Coverage Matrix](../Coverage-Matrix.md) · [Residency & Compliance Deep-Dive](../Architecture-Scenarios/Residency-Runtime-And-Compliance-Deep-Dive.md) · [D3 Integration](./D3-Integration.md)
 
 Domain 1 tests whether you can translate messy enterprise requirements into a defensible Claude system architecture. At the Professional level, the exam rarely asks what an architectural pattern is in the abstract. Instead, it presents competing constraints—such as strict cloud data residency, a tight Service Level Agreement (`SLA`), irreversible financial or legal actions, and a platform team's desire for zero-operations hosting—and asks you to identify the **binding constraint**, select the simplest sound architecture, and accept the resulting trade-offs explicitly.
 

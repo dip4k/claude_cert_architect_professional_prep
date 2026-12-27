@@ -5,7 +5,7 @@
   1. **Unsupportable Commitments in Requirements and SLAs**
   2. **Architecture Decision Records**
   3. **Operational Handoff Completeness**
-- **Canonical Core Modules & Blueprint:** [Exam Blueprint](../Exam-Blueprint.md) · [M09: Observability and SRE](../../../../09-OBSERVABILITY-AND-SRE/README.md) · [M10: Cost, Latency, and Scale](../../../../10-COST-LATENCY-AND-SCALE/README.md) · [M01: LLM Foundations](../../../../01-LLM-FOUNDATIONS/README.md)
+- **Related Guides & Blueprint:** [Exam Blueprint](../Exam-Blueprint.md) · [D1 Solution Design](./D1-Solution-Design-and-Architecture.md) · [D5 Governance](./D5-Governance-Safety-and-Risk-Management.md)
 
 Domain 6 (`7%`) tests whether you can protect both engineering teams and business stakeholders from unrealistic promises before launch, document architectural choices honestly when trade-offs are unavoidable, and hand off a production Claude system so the receiving operations team can run it without guesswork. Even though it is the smallest domain by weight, its items appear as subtle scenario traps where a technically impressive option fails because it overpromises certainty or omits an operational dependency.
 

@@ -11,7 +11,7 @@
 6. **Cost and Latency Optimization**
 7. **Model Version Migration**
 
-**Canonical Core Modules:** [M01 LLM Foundations](../../../../01-LLM-FOUNDATIONS/README.md) · [M07 Evaluation Engineering](../../../../07-EVALUATION-ENGINEERING/README.md) · [M09 Observability and SRE](../../../../09-OBSERVABILITY-AND-SRE/README.md) · [M10 Cost, Latency, and Scale](../../../../10-COST-LATENCY-AND-SCALE/README.md) · [M14 Model Adaptation](../../../../14-MODEL-ADAPTATION/README.md)
+**Related Guides:** [D2 Models & Context](./D2-Claude-Models-Prompting-and-Context-Engineering.md) · [D3 Integration](./D3-Integration.md) · [Decision Trade-Offs](../Decision-Tradeoffs/Diagnostics.md)
 
 Domain 4 tests whether you can prove that a Claude system actually works on real production traffic, design statistically sound comparisons within a fixed budget, isolate the exact root cause when traces fail, optimize spend without breaking your quality floor, and migrate safely across model deprecations.
 

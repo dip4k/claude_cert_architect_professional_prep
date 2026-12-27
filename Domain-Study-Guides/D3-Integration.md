@@ -12,7 +12,7 @@
 7. **Progressive Discovery vs. Monolithic Context Loading**
 8. **Production Reliability Controls**
 
-**Canonical Core Modules:** [M03 Context Engineering](../../../../03-CONTEXT-ENGINEERING/README.md) · [M04 RAG and Knowledge Systems](../../../../04-RAG-AND-KNOWLEDGE-SYSTEMS/README.md) · [M05 Tools, API, and MCP](../../../../05-TOOLS-API-AND-MCP/README.md) · [M06 Agents and Orchestration](../../../../06-AGENTS-AND-ORCHESTRATION/README.md) · [M08 AI Security and Governance](../../../../08-AI-SECURITY-AND-GOVERNANCE/README.md) · [M09 Observability and SRE](../../../../09-OBSERVABILITY-AND-SRE/README.md) · [M10 Cost, Latency, and Scale](../../../../10-COST-LATENCY-AND-SCALE/README.md) · [M11 Advanced Agents and Durability](../../../../11-ADVANCED-AGENTS-AND-DURABILITY/README.md)
+**Related Guides:** [Integration & RAG Deep-Dive](../Architecture-Scenarios/Integration-Retrieval-And-Reliability-Deep-Dive.md) · [D1 Solution Design](./D1-Solution-Design-and-Architecture.md) · [D5 Governance](./D5-Governance-Safety-and-Risk-Management.md)
 
 Domain 3 carries the **highest weight (`21%`)** on the `CCAR-P` exam. It tests whether you can connect Claude to enterprise tools, knowledge stores, and remote agents safely, observably, and reliably—without leaking credentials, blowing latency budgets, or triggering duplicate financial side effects under retry storms.
 

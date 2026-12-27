@@ -8,7 +8,7 @@
   4. **Human-in-the-Loop Checkpoints**
   5. **Architectural Controls for Compliance Obligations**
   6. **Bias Source Identification and Mitigation**
-- **Canonical Core Modules & Blueprint:** [Exam Blueprint](../Exam-Blueprint.md) · [M08: AI Security and Governance](../../../../08-AI-SECURITY-AND-GOVERNANCE/README.md) · [M07: Evaluation Engineering](../../../../07-EVALUATION-ENGINEERING/README.md) · [M05: Tools, API, and MCP](../../../../05-TOOLS-API-AND-MCP/README.md)
+- **Related Guides & Blueprint:** [Exam Blueprint](../Exam-Blueprint.md) · [Residency & Compliance Deep-Dive](../Architecture-Scenarios/Residency-Runtime-And-Compliance-Deep-Dive.md) · [D3 Integration](./D3-Integration.md)
 
 Domain 5 tests whether you can design layered, enforceable defenses around a Claude system without breaking legitimate business workflows. At the Professional Architect level, the exam penalizes both extremes: naive "prompt-only" safety rules that an attacker can bypass, and heavy-handed manual gates on every step that paralyze operations and cause reviewer fatigue.
 
