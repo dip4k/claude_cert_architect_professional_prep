@@ -38,15 +38,9 @@ config:
   flowchart:
     padding: 16
 ---
-flowchart LR
-  subgraph C["Hard Cloud Residency?"]
-    direction TB
-    B1["Yes -> Bedrock / Vertex / Foundry"] --> B2["Own Agent SDK loop\nAccept feature lag"]
-  end
-  subgraph A["Anthropic 1P API / ZDR"]
-    direction TB
-    A1["Managed Agents GA"] --> A2["Files API + Skills + PTC\n(Hub-and-spoke empty [])"]
-  end
+flowchart TD
+  REQ{"Hard Cloud\nResidency?"} -->|"Yes (AWS / GCP / Azure)"| CL["Bedrock / Vertex / Foundry\nOwn Agent SDK loop;\naccept feature lag"]
+  REQ -->|"No (1P API / ZDR)"| P1["Anthropic 1P API\nManaged Agents GA + Files\n+ Skills + PTC ([] subagents)"]
 ```
 
 - **Task Delegation (`D1.1`):** Let Claude read, summarize, and draft; pause irreversible external mutations (payments, legal commitments) in application code for human sign-off.
@@ -73,16 +67,14 @@ config:
   flowchart:
     padding: 16
 ---
-flowchart LR
-  subgraph R["Retrieval Strategy"]
-    direction TB
-    FC["<=60% Window Static\n-> Full-Corpus Cache"] --> HG["Millions / Tight SLA\n-> Hybrid RAG + ACLs"]
-    HG --> AG["Live Multi-Hop\n-> Agentic Search (max_steps)"]
-  end
-  subgraph T["Safe Tooling & Auth"]
-    direction TB
-    O1["OAuth 2.1 + RFC 8707\n+ Origin check"] --> I1["Gateway idempotency_key\n+ strict: true (4-5 tools)"]
-  end
+flowchart TD
+  RET{"Select Retrieval Strategy"} -->|"<=60% Window Static"| FC["Full-Corpus Cache"]
+  RET -->|"Millions / Tight SLA"| HG["Hybrid RAG + ACLs"]
+  RET -->|"Live Multi-Hop"| AG["Agentic Search (max_steps)"]
+  FC --> SEC["Protect Every Call\nOAuth 2.1 + RFC 8707 + Origin"]
+  HG --> SEC
+  AG --> SEC
+  SEC --> ID["Gateway idempotency_key\n+ strict: true (4-5 tools)"]
 ```
 
 - **Tools & Schemas (`D3.1`):** Scope each agent to `4–5` tools, split read vs. write, set `strict: true` (`additionalProperties: false`), return **`isError: false`** on `0` valid search hits (`isError: true` for real failures; note `MCP` `isError` vs. Messages `is_error`), and remember thinking mode allows only `tool_choice` `"auto"` or `"none"`.
